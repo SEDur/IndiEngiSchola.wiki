@@ -1,1 +1,0 @@
-This is the page for 2D FDTD
