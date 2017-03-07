@@ -21,8 +21,10 @@ to undertake. The aim of this dissertation is to explore two methods of solving
 the acoustic wave equation in a time-stepping fashion, that may significantly
 reduce total computation time for very large problems. These methods are the
 Sparse Finite Difference Time Domain Method(SFDTD), and the
-Pseudospectral Time Domain Method(PSTD). In this proposal, the second
-order Finite Difference Time Domain Method(FDTD) is introduced, as this is
-the benchmark method for the dissertation. The two methods of interested are
-introduced. Finally, some concepts around parallelisation are discussed.
+Pseudospectral Time Domain Method(PSTD).
 
+# Rational
+
+I want to simulate larger spaces faster
+
+# Research Prblem
