@@ -2,11 +2,10 @@
 The use of acoustic modelling has expanded from theatre and concert hall
 design using scale models, through to large format loudspeaker system
 deployment, environmental noise studies, virtual reality applications, and
-video game auralization, using innovative tools[1][2]. Many of the packages
+video game auralization using innovative tools[1][2]. Many of the packages
 used to simulate acoustic behaviour, do so using estimation and simplified
 physical concepts that do not directly simulate wave behaviour or produce
-direct results.
-
+direct solutions.
 
 Time domain methods for solving a simplified wave equation for acoustics
 may produce direct auralization of sound fields including fundamental acoustic
